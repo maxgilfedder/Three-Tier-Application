@@ -102,6 +102,7 @@ NAT Gateway for Outbound Connectivity- Although the most expensive part of this 
 Infrastructure Cost Summary
 Total Monthly Spend: ≈$148.96
 
+
 Database Layer
 RDS MySQL Instance — ≈$24.82
 
@@ -111,6 +112,7 @@ Compute
 EC2 Instances — ≈$33.87
 
 Config: 4x t2.micro (2 Web, 2 App)
+
 
 Networking & Traffic
 Managed NAT Gateway — ≈$32.85
@@ -125,6 +127,7 @@ Public IPv4 Addresses — ≈$18.25
 
 Detail: ≈5 IPs (NAT EIP, 2 Web Nodes, ALB)
 
+
 Storage & DNS
 Storage (EBS & RDS) — ≈$5.82
 
@@ -134,9 +137,12 @@ Route 53 — $0.50
 
 Detail: 1 Hosted Zone (resta.uk)
 
+
 Remove web tier public IPs- Web tier EC2 instances are assigned public IPs, but they are not necessary because they are sat behind the Internet facing ALB. Change map_public_ip_on_launch to false instead. Could save $7.50 a month
 
+
 Single RDS deployment- As this is just for testing, there is no real need for multi az deployment of the RDS instance. Could save $12.41 a month
+
 
 Total potential savings: $36.51
 New Monthly Cost: $112.45
