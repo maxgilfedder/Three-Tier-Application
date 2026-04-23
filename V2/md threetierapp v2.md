@@ -107,8 +107,8 @@ Networking,Load Balancers,2x Application Load Balancers (Base),~$32.85
 Networking,Public IPv4 Addresses,"~5 IPs (NAT EIP, 2 Web Nodes, ALB)",~$18.25
 Storage,EBS & RDS Volumes,32GB EBS (4x8) + 20GB RDS,~$5.82
 DNS,Route 53,1 Hosted Zone (resta.uk),$0.50 
-,,,
-TOTAL,,Standing Monthly Total,~$148.96
+
+TOTAL Standing Monthly Total ~$148.96
 
 Remove web tier public IPs- Web tier EC2 instances are assigned public IPs, but they are not necessary because they are sat behind the Internet facing ALB. Change map_public_ip_on_launch to false instead. Could save $7.50 a month
 
