@@ -99,20 +99,20 @@ NAT Gateway for Outbound Connectivity- Although the most expensive part of this 
 
 
 
-📊 Infrastructure Cost Summary
+Infrastructure Cost Summary
 Total Monthly Spend: ≈$148.96
 
-🗄️ Database Layer
+Database Layer
 RDS MySQL Instance — ≈$24.82
 
 Config: db.t3.micro | Multi-AZ: True
 
-⚡ Compute
+Compute
 EC2 Instances — ≈$33.87
 
 Config: 4x t2.micro (2 Web, 2 App)
 
-🌐 Networking & Traffic
+Networking & Traffic
 Managed NAT Gateway — ≈$32.85
 
 Detail: 1 Managed Gateway (Hourly Base)
@@ -125,7 +125,7 @@ Public IPv4 Addresses — ≈$18.25
 
 Detail: ≈5 IPs (NAT EIP, 2 Web Nodes, ALB)
 
-💾 Storage & DNS
+Storage & DNS
 Storage (EBS & RDS) — ≈$5.82
 
 Detail: 32GB EBS (4x8) + 20GB RDS
