@@ -5,6 +5,8 @@ Objective
 
 Evolve the three tier architecture from version 1 and implement changes to produce a functional and dynamic ledger rather than just the static images as seen previously. This ledger will enforce end to end HTTPS encryption with SSL termination rather than accepting insecure HTTP for public traffic. Secure identity based remote management will be implemented for debugging purposes on the EC2 instances in both app and web tiers.
 
+
+
 Key Changes and fixes
 
 HTTPS protocol Integration
