@@ -1,4 +1,4 @@
-3 Tier Application v2 Write up
+3 Tier Application v2 
 
 
 Objective
