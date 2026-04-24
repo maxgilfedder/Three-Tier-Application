@@ -150,7 +150,7 @@ New Monthly Cost: $112.45
 
 Outcome 
 
-Success!
+This iteration successfully evolved the application from a basic static three-tier deployment into a production-style, security-hardened and dynamically provisioned architecture. End-to-end HTTPS was implemented with enforced TLS termination at the ALB, ensuring all external traffic is encrypted and the application is safely accessible via a stable Route 53 domain. The system now supports identity-based management via AWS SSM, removing SSH exposure entirely and significantly reducing the attack surface. Infrastructure became fully portable and environment-agnostic through the removal of hardcoded values and improved Terraform-driven configuration injection, allowing repeatable deployments across regions and accounts. Health checks and auto scaling improvements introduced true self-healing behaviour across tiers, while database high availability and network segmentation improved resilience and fault tolerance. Cost analysis and trade-offs further demonstrated an understanding of real-world architectural constraints and optimisation decisions. Overall, the project now represents a secure, scalable, and maintainable cloud-native architecture with clear alignment to enterprise-grade design principles.
 
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
