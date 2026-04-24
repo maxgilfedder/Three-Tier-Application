@@ -5,7 +5,7 @@ Objective
 
 Evolve the three tier architecture from version 1 and implement changes to produce a functional and dynamic ledger rather than just the static images as seen previously. This ledger will enforce end to end HTTPS encryption with SSL termination rather than accepting insecure HTTP for public traffic. Secure identity based remote management will be implemented for debugging purposes on the EC2 instances in both app and web tiers.
 
-
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 Key Changes and fixes
 
@@ -49,6 +49,7 @@ Removed Hardcoded Availability Zones
 
 Removed inline Security Group Policies
 * Created aws_security_group_rule resources
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 
 Result of changes
@@ -84,6 +85,7 @@ RDS Highly Available
 Fixed Circular dependency errors
 * Prevent graph cycles during terraform provisioning with standalone security group rules
 
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 Trade Offs and Considerations
 
@@ -99,6 +101,7 @@ Idempotence via Bash Script- Idempotence is achieved with ‘IF NOT EXIST’ log
 
 NAT Gateway for Outbound Connectivity- Although the most expensive part of this project, the NAT Gateway allows the App tier and Database Tier to be in private subnets. This gateway abstracts these tiers from the public internet and is realistic for enterprise security standards. These subnets have one way connectivity for SSM communication for example but it is impossible for anything outside of the application to establish a connection
 
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 
 📊 Infrastructure Cost Summary
@@ -143,11 +146,13 @@ Single RDS deployment- As this is just for testing, there is no real need for mu
 Total potential savings: $36.51
 New Monthly Cost: $112.45
 
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 Outcome 
 
 Success!
 
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 Meta Analysis 
 * This process of making the Version 2 has been transformative in my knowledge of how to write documentation and communicate my work
@@ -155,6 +160,7 @@ Meta Analysis
 * I established that it is key to write documentation as I produce the work, and not leave it until the end as to keep the information fresh 
 * My of the bulk of the 2000 words should instead be concise comments in the actual .tf files for mostly my own benefit 
 * Future projects or iterations of this project will take half the time with these lessons learned 
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 Improvements to be made in V3
 * Fix issue where ledger count rises unexpectedly 
