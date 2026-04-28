@@ -2,13 +2,13 @@
 
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-Project Objectives
+**Project Objectives**
 
 Create a three tier application to act as a visitor ledger to accurately track how many visits have been made to the web tier EC2 instances. The architecture will be comprised of the aforementioned web tier of EC2 instances, compute layer EC2 instances and finally a database tier of RDS instances. Security will be a priority with Security Group rules keeping unnecessary ports and protocols out of operation to reduce attack surface. This entire project will be created in Terraform IaC and architecture diagrams will be provided.
 
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-Infrastructure Design Overview 
+**Infrastructure Design Overview**
 
 This 3-tier architecture is deployed across two Availability Zones (us-east-1a and 1b) to ensure high availability, with infrastructure managed via Terraform and state persisted in an S3 backend. Both the web and application tiers utilize Auto Scaling Groups and Launch Templates for elasticity, currently serving static status messages through bootstrap scripts. While the compute layers are redundant, the RDS MySQL database is provisioned in a single Availability Zone to optimize for Free Tier costs, though the underlying networking is structurally prepared for a Multi-AZ production transition.
 
@@ -28,7 +28,7 @@ See V2
 
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-Services Used
+**Services Used**
 
 * IaC: Terraform
 * Compute: EC2, Auto Scaling Groups, Launch Templates
@@ -37,7 +37,7 @@ Services Used
 * Security & Storage: Security Groups, IAM, S3 (Remote State)
 
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------
-Improvements to be made
+**Improvements to be made**
 * Add a Route 53 certificate and allow the web tier ALB and EC2 instances to accept and utilise HTTPS traffic
 * Have the Web tier EC2 instances do more than just display a static message
 * Make the app tier EC2 instances function beyond a static message by adding logic to be able to write MySQL queries to the database and be able to retrieve them.
