@@ -104,21 +104,38 @@ NAT Gateway for Outbound Connectivity- Although the most expensive part of this 
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 Services Used
+
+IaC
+* Terraform
+
+Compute
+
 * Amazon EC2
 * Amazon EC2 Auto Scaling Groups
 * AWS Launch Templates
-* Amazon VPC
+
+Networking
+
+*  Amazon VPC
 * Elastic Load Balancing
 * Internal ALB
 * Amazon Route 53
 * NAT Gateway
 * Internet Gateway
+* Route Tables
+
+Storage
+
 * Amazon RDS
 * Amazon EBS
+* * S3 (Remote State)
+
+Security
 * AWS Certificate Manager
 * AWS IAM
 * VPC Security Groups
 * Amazon System Manager
+* S3 (Remote State)
 
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
