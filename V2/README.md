@@ -1,13 +1,13 @@
 3 Tier Application v2 
 
 
-Objective
+**Objective**
 
 Evolve the three tier architecture from version 1 and implement changes to produce a functional and dynamic ledger rather than just the static images as seen previously. This ledger will enforce end to end HTTPS encryption with SSL termination rather than accepting insecure HTTP for public traffic. Secure identity based remote management will be implemented for debugging purposes on the EC2 instances in both app and web tiers.
 
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-Key Changes and fixes
+**Key Changes and fixes**
 
 HTTPS protocol Integration
 * Registered resta.uk in Route 53
@@ -52,7 +52,7 @@ Removed inline Security Group Policies
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 
-Result of changes
+**Result of changes**
 
 Verified End to End Security via SSL Termination on the Internet Facing Load Balancer
 * Allows for the users browser to mark resta.uk as safe and secure with the padlock on the search bar. Without this, the application is not usable by the public.
@@ -87,7 +87,7 @@ Fixed Circular dependency errors
 
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-Trade Offs and Considerations
+**Trade Offs and Considerations**
 
 Multi AZ RDS Deployment- RDS running in a single AZ is free tier eligible, but this represent a single point of failure fro the datable tier. Multi AZ mode is not free but allows for the database to be highly available across a region via a synchronous standby replica instance.
 
@@ -103,7 +103,7 @@ NAT Gateway for Outbound Connectivity- Although the most expensive part of this 
 
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-Services Used
+**Services Used**
 
 IaC
 * Terraform
@@ -140,7 +140,7 @@ Security
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 
-📊 Infrastructure Cost Summary
+**📊 Infrastructure Cost Summary**
 Total Monthly Spend: ≈$148.96
 
 🗄️ Database Layer
@@ -184,7 +184,7 @@ New Monthly Cost: $112.45
 
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-Outcome 
+**Outcome**
 
 This iteration successfully evolved the application from a basic static three-tier deployment into a production-style, security-hardened and dynamically provisioned architecture. End-to-end HTTPS was implemented with enforced TLS termination at the ALB, ensuring all external traffic is encrypted and the application is safely accessible via a stable Route 53 domain. The system now supports identity-based management via AWS SSM, removing SSH exposure entirely and significantly reducing the attack surface. Infrastructure became fully portable and environment-agnostic through the removal of hardcoded values and improved Terraform-driven configuration injection, allowing repeatable deployments across regions and accounts. Health checks and auto scaling improvements introduced true self-healing behaviour across tiers, while database high availability and network segmentation improved resilience and fault tolerance. Cost analysis and trade-offs further demonstrated an understanding of real-world architectural constraints and optimisation decisions. Overall, the project now represents a secure, scalable, and maintainable cloud-native architecture with clear alignment to enterprise-grade design principles.
 
@@ -213,7 +213,7 @@ Version 2 of this project significantly improved my ability to communicate techn
   These improvements will significantly reduce delivery time for future projects while increasing the quality and professionalism of outputs.
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-Improvements to be made in V3
+**Improvements to be made in V3** 
 * Fix issue where ledger count rises unexpectedly 
 * Implement observability with CloudWatch
 * Implement Defence in depth with WAF
