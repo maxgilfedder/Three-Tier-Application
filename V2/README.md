@@ -104,21 +104,21 @@ NAT Gateway for Outbound Connectivity- Although the most expensive part of this 
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 Services Used
-Amazon EC2
-Amazon EC2 Auto Scaling Groups
-AWS Launch Templates
-Amazon VPC
-Elastic Load Balancing
-Internal ALB
-Amazon Route 53
-NAT Gateway
-Internet Gateway
-Amazon RDS
-Amazon EBS
-AWS Certificate Manager
-AWS IAM
-VPC Security Groups
-Amazon SYstem Manager
+* Amazon EC2
+* Amazon EC2 Auto Scaling Groups
+* AWS Launch Templates
+* Amazon VPC
+* Elastic Load Balancing
+* Internal ALB
+* Amazon Route 53
+* NAT Gateway
+* Internet Gateway
+* Amazon RDS
+* Amazon EBS
+* AWS Certificate Manager
+* AWS IAM
+* VPC Security Groups
+* Amazon System Manager
 
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
