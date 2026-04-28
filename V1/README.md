@@ -30,11 +30,11 @@ See V2
 
 Services Used
 
-IaC: Terraform
-Compute: EC2, Auto Scaling Groups, Launch Templates
-Networking: VPC, Subnets, Internet Gateway, NAT Gateway, Application Load Balancers (ALB), Route Tables
-Database: RDS (MySQL)
-Security & Storage: Security Groups, IAM, S3 (Remote State)
+* IaC: Terraform
+* Compute: EC2, Auto Scaling Groups, Launch Templates
+* Networking: VPC, Subnets, Internet Gateway, NAT Gateway, Application Load Balancers (ALB), Route Tables
+* Database: RDS (MySQL)
+* Security & Storage: Security Groups, IAM, S3 (Remote State)
 
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------
 Improvements to be made
