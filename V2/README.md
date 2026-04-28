@@ -190,12 +190,27 @@ This iteration successfully evolved the application from a basic static three-ti
 
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-Meta Analysis 
-* This process of making the Version 2 has been transformative in my knowledge of how to write documentation and communicate my work
-* My first draft of this was 2000 words and did not contain the structure it currently does, and many features such as the ‘Cost and Alternatives’ and ‘Trade Offs and Considerations’ sections
-* I established that it is key to write documentation as I produce the work, and not leave it until the end as to keep the information fresh 
-* My of the bulk of the 2000 words should instead be concise comments in the actual .tf files for mostly my own benefit 
-* Future projects or iterations of this project will take half the time with these lessons learned 
+
+### Meta Analysis
+
+Version 2 of this project significantly improved my ability to communicate technical architecture in a clear, structured, and stakeholder-friendly format.
+
+- **Structured Documentation:**  
+  Evolved from an unstructured 2000-word draft into a concise, well-organised document with dedicated sections such as *Cost & Alternatives* and *Trade-offs & Considerations*. This mirrors how architecture decisions are presented in real-world environments.
+
+- **Clarity Over Volume:**  
+  Shifted from verbose explanations to focused, high-signal documentation. Detailed implementation logic is now captured directly within Terraform (`.tf`) files as inline comments, keeping architecture documentation concise and decision-focused.
+
+- **Documentation as a Continuous Process:**  
+  Adopted an iterative approach—writing documentation alongside development rather than retrospectively. This ensures accuracy, better decision tracking, and clearer reasoning.
+
+- **Separation of Concerns:**  
+  Established a clear boundary between:
+  - **Architecture documentation** (design decisions, trade-offs, outcomes)  
+  - **Implementation detail** (Terraform code and comments)
+
+- **Efficiency Gains for Future Work:**  
+  These improvements will significantly reduce delivery time for future projects while increasing the quality and professionalism of outputs.
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 Improvements to be made in V3
